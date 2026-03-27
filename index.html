@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeeklyFlow | Planejador Inteligente</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>Weekly<span>Flow</span></h1>
+                <div class="stats-container">
+                    <span id="progress-text">0% Concluído</span>
+                    <div class="progress-bar">
+                        <div id="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button id="theme-toggle" title="Alternar Tema">🌓</button>
+                    <button id="clear-all" class="btn-danger">Limpar Semana</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="grid-days">
+            </main>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2 id="modal-title">Nova Tarefa</h2>
+            <input type="text" id="task-input" placeholder="O que precisa ser feito?" maxlength="200">
+            <div class="priority-selector">
+                <label><input type="radio" name="priority" value="low" checked> 🟢 Baixa</label>
+                <label><input type="radio" name="priority" value="medium"> 🟡 Média</label>
+                <label><input type="radio" name="priority" value="high"> 🔴 Alta</label>
+            </div>
+            <div class="modal-actions">
+                <button id="cancel-btn">Cancelar</button>
+                <button id="save-btn" class="btn-primary">Salvar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
